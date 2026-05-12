@@ -1,0 +1,5 @@
+donor_id,recency_days,donation_frequency,total_donated,avg_donation,email_open_rate,campaign_click_rate,volunteer_hours,age,income_estimate,cluster,segment_name,recommended_strategy
+900001,25,10,4500,450.0,0.72,0.35,18,52,140000,3,Major Donors,"Focus on relationship management, executive outreach, and high-impact reporting."
+900002,420,1,75,75.0,0.05,0.01,0,29,48000,1,Mid-Level Supporters,Increase donor engagement through recurring donation programs and targeted campaigns.
+900003,95,4,850,212.5,0.33,0.15,5,41,76000,3,Major Donors,"Focus on relationship management, executive outreach, and high-impact reporting."
+900004,12,8,25000,3125.0,0.84,0.4,25,60,220000,0,At-Risk Donors,Launch re-engagement campaigns with personalized impact stories and reminders.
